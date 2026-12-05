@@ -1,5 +1,9 @@
 # Привет! Я Диляра 👋
-
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![BPMN](https://img.shields.io/badge/BPMN_2.0-FF6B6B?style=for-the-badge)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
 Студентка 2 курса КФУ («Бизнес-информатика»), начинающий системный и бизнес-аналитик. 
 Здесь собрано мое портфолио с учебными и практическими проектами.
 
